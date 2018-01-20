@@ -10,18 +10,18 @@ In this post, we are going to talk about Product Schedule, Salesforce doesn't su
       *  ProductSchTable (Product schedule list) 
          * ProductSchRow
          * OppLineItemRow
-2) Evenets
-   2.1) c:Evt_OppLineItemSel
-      2.1.1)Event use to pass Oppline from Product Search Results and Oppline Item Row component.
-   2.2) c:Evt_ProdSchButton  
-      2.2.1) Event used to manage buttons(back, Next and Save)  in ProductSchTable component.
-   2.3) C:Evt_UpdateProdSchList
-      2.3.1) This Event used to get updated ProdSchedule list from server event fired from Opplineitem Component 
+*  Evenets
+   *  c:Evt_OppLineItemSel
+      * Event use to pass Oppline from Product Search Results and Oppline Item Row component.
+   * c:Evt_ProdSchButton  
+     *  Event used to manage buttons(back, Next and Save)  in ProductSchTable component.
+   * C:Evt_UpdateProdSchList
+      * This Event used to get updated ProdSchedule list from server event fired from Opplineitem Component 
              on delete of record.
-   2.4) c:Evt_ValidateSaveProdSchs
-      2.4.1) This Event used to validate the ProdSchedule records before saving them.
-   2.5) c:Evt_RemoveProdSchRow
-      2.5.1) This Event used to remove the record from List when use clicks on delete button MessageComponent
+   * c:Evt_ValidateSaveProdSchs
+      * This Event used to validate the ProdSchedule records before saving them.
+   * c:Evt_RemoveProdSchRow
+      * This Event used to remove the record from List when user clicks on delete button MessageComponent
 
 
 
