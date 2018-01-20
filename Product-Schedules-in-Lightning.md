@@ -2,7 +2,7 @@ Use product schedules to determine the payment and delivery cycles for products 
 1) A quantity schedule determines when a product is delivered.
 2) A quantity schedule is suitable if your customers pay once but receive the product in increments, for example, as with an annual magazine subscription for a monthly magazine. A quantity schedule defines the dates, the number of units, and the number of instalments for payments, shipping, or other use as determined by your company.
 
-In this post, we are going to talk about Product Schedule, Salesforce doesn't support product schedule in lighting I have created a sample application that can be used as Product Schedule. For this application, I am using a custom object Opportunity LineItem Schedule Shadow(at![Config](https://github.com/cachedpraveen/Impages/blob/master/Screen%20Shot%202018-01-19%20at%209.46.51%20PM.png). 
+In this post, we are going to talk about Product Schedule, Salesforce doesn't support product schedule in Lightning I have created a sample application that can be used as Product Schedule. For this application, I am using a custom object Opportunity LineItem Schedule Shadow(at![Config](https://github.com/cachedpraveen/Impages/blob/master/Screen%20Shot%202018-01-19%20at%209.46.51%20PM.png). 
 * Need add products to opp
 ![](https://github.com/cachedpraveen/Impages/blob/master/Screen%20Shot%202018-01-19%20at%209.54.47%20PM.png)
 ![Product Sce](https://github.com/cachedpraveen/Impages/blob/master/Screen%20Shot%202018-01-19%20at%209.55.19%20PM.png)
@@ -30,6 +30,7 @@ In this post, we are going to talk about Product Schedule, Salesforce doesn't su
    * c:Evt_RemoveProdSchRow
       * This Event used to remove the record from List when user clicks on delete button MessageComponent
 
+Product Schedules in Lightning
 Code: https://github.com/cachedpraveen/ProductSchedule
 
 
