@@ -4,12 +4,12 @@ Use product schedules to determine the payment and delivery cycles for products 
 
 In this post, we are going to talk about Product Schedule, Salesforce doesn't support product schedule in lighting I have created a sample application that can be used as Product Schedule. For this application, I am using a custom object Opportunity LineItem Schedule Shadow(attached configuration). 
 * Components
-  * ) product schedule (Main Component) 
-      1.1.1)OppProductSearch (search Component)
-      1.1.2)OppProductSearchResult (Product search results)
-      1.1.3) ProductSchTable (Product schedule list) 
-         1.1.3.1)ProductSchRow
-         1.1.3.2)OppLineItemRow
+  * product schedule (Main Component) 
+      * OppProductSearch (search Component)
+      * OppProductSearchResult (Product search results)
+      *  ProductSchTable (Product schedule list) 
+         * ProductSchRow
+         * OppLineItemRow
 2) Evenets
    2.1) c:Evt_OppLineItemSel
       2.1.1)Event use to pass Oppline from Product Search Results and Oppline Item Row component.
